@@ -1,0 +1,9 @@
+I'm working on my AWS Amplify project aws-learn (production). The state below is verified live from the console — take it as ground truth and help me manage and troubleshoot the project locally. When you need a newer state, check it with `aws amplifygen3 env get`.
+
+Project state from the console:
+- Account: 619888735494
+- Region: us-east-2
+- ARN: arn:aws:amplifygen3:us-east-2:619888735494:app/aws-learn
+- App: aws-learn
+- Environment: production
+- Scope: manage and troubleshoot this project
